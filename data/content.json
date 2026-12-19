@@ -771,6 +771,38 @@
         "role": "Full-stack & AI engineer · 237 commits"
       },
       {
+        "title": "OR Studio",
+        "badge": "AI / LLM",
+        "year": "2026",
+        "featured": true,
+        "categories": [
+          "ai",
+          "web"
+        ],
+        "description": "An open-source Operations Research toolkit: describe an optimisation problem in plain language and an LLM agent picks the algorithm, writes the model, solves it and explains the result.",
+        "details": "The agent chooses among **22 solvers** (LP/MIP, networks, scheduling, queueing, inventory, Markov chains, games, nonlinear), writes the variables, objective, constraints and a LaTeX formulation, then generates the solver input. If the solver rejects it, the error goes back to the LLM for up to two repair rounds. Jobs run in the background with live progress, logs and convergence charts, and the result is explained in business terms: binding constraints, shadow prices, critical path, sensitivity. Every solver also runs from JSON without the AI, in the Streamlit app, the CLI or Python.",
+        "highlights": [
+          "22 solvers on SciPy HiGHS and SLSQP, plus textbook two-phase simplex and branch & bound",
+          "Any LLM provider (Groq, Cloudflare Workers AI, OpenAI, Anthropic, Ollama) through adapters with automatic fallback",
+          "LLM-written math compiled through an AST whitelist, never eval'd",
+          "Optional Rust kernels (PyO3): Held-Karp on 13 cities from 0.12 s to 0.001 s; GPU scoring for the genetic algorithm",
+          "160 offline tests checked against independently computed optima; CI on Linux, Windows and macOS"
+        ],
+        "tags": [
+          "Python",
+          "SciPy",
+          "Streamlit",
+          "LLM",
+          "Rust",
+          "Operations Research"
+        ],
+        "image": "assets/projects/ors-studio.jpg",
+        "gallery": [],
+        "demo": "https://ors-studio.streamlit.app/",
+        "repo": "https://github.com/w2001-RF/ORS-studio",
+        "role": ""
+      },
+      {
         "title": "AI-Driven Cache Benchmark",
         "badge": "AI Research",
         "year": "2026",
